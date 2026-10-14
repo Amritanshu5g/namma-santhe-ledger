@@ -36,16 +36,6 @@ data/ → Models and storage handling
 adapter/ → List adapters
 utils/ → Helper classes
 
----
-
-## ⚙️ Setup Instructions
-
-### Clone the Repository
-
-git clone [https://github.com/malikarshid01430-byte/NammaSantheLedger.git](https://github.com/malikarshid01430-byte/NammaSantheLedger.git)
-
----
-
 ### Or Download ZIP
 
 1. Go to the repository on GitHub
@@ -113,21 +103,3 @@ Fork the repository
 Create a new branch
 Make changes and commit
 Push and create a pull request
-
----
-
-## 📄 License
-
-MIT License
-
----
-
-## 👨‍💻 Author
-
-Developed by Arshid Ahmad Malik
-
----
-
-## ⭐ Support
-
-If you find this project useful, give it a star
